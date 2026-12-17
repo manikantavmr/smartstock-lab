@@ -1,0 +1,2 @@
+#smartstock
+ syenthicc warehouse inventorylab.
